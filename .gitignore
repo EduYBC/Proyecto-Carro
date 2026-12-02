@@ -1,0 +1,10 @@
+# Archivos temporales del sistema y editores
+*.bak
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Carpetas de compilacion local de Arduino
+build/
